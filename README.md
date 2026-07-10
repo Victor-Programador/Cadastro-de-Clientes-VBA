@@ -44,20 +44,16 @@ Além do cadastro, o sistema conta com recursos para facilitar a visualização 
 
 ### Formulário de Cadastro
 
-> *(Adicione aqui um print da tela do formulário.)*
-
 <p align="center">
-<img src="imagem/formulario.png" width="700">
+<img src="Imagem/formulario.png" width="700">
 </p>
 
 ---
 
 ### Lista de Clientes
 
-> *(Adicione aqui um print da tela da base de clientes.)*
-
 <p align="center">
-<img src="imagem/lista.png" width="700">
+<img src="Imagem/lista.png" width="700">
 </p>
 
 ---
